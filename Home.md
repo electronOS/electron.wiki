@@ -30,13 +30,25 @@ electron was created by iH8Ra1n in 2018. It is a free and open source kernel, wh
 
 # SYSCALLS
 
-SET_ALIVE(i); set ALIVE to i. (shutdown if not 0)
+```c
+SET_ALIVE(i);
+```
+set ALIVE to i. (shutdown if not 0)
 
-add_module(int port, inptr ptr); add kernel module. ptr is a pointer to a function. 
+```c
+add_module(int port, inptr ptr);
+```
+add kernel module. ptr is a pointer to a function. 
 
-run_module(int port, int i); launch kernel module at port, pass argument i. 
+```c
+run_module(int port, int i);
+```
+launch kernel module at port, pass argument i. 
 
-shutdown(); kill the kernel
+```c
+shutdown();
+```
+kill the kernel
 
 
 # STANDARD
