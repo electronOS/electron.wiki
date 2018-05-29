@@ -31,7 +31,7 @@ electron was created by iH8Ra1n in 2018. It is a free and open source kernel, wh
 # SYSCALLS
 
 ```c
-SET_ALIVE(i);
+SET_ALIVE(int i);
 ```
 set ALIVE to i. (shutdown if not 0)
 
