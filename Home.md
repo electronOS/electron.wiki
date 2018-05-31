@@ -10,11 +10,11 @@ The main kernel is in source/kernel.c and the boot file is in source/boot.asm.
 
 core-utils is a set of utilities for the electron kernel. By default, it includes the following commands. 
 
-A - about info
+about - about info
 
-S - shutdown electron
+shutdown - shutdown electron
 
-C - clear screen
+clear - clear screen
 
 # LICENSE
 
@@ -57,15 +57,20 @@ ALL modules have to set mod_success to 1 upon succeeding, for electron to know i
 
 void functions do not look like this:
 
+```c
 void func(void){};
+```
 
 void functions look like this:
 
+```c
 void func() {};
+```
 
 (arguments are fine)
 
-if statements, or anything that uses {}, start on the SAME line, use a space between the () and {}, and have a ; after }. 
+if statements, or anything that uses {}, start on the SAME line, use a space between the () and {}, and have a ; after 
+}. 
 
 # REQUIREMENTS
 
