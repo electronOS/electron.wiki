@@ -1,14 +1,13 @@
 # MODULES
 
-Modules are snippets of code that can be inserted into the kernel, to run in the elecSH shell, or in other programs. 
+Modules are snippets of code that can be inserted into the kernel, to run in other programs. 
 
 Note that module ports >= 65536 are reserved for the kernel. 
 
 Here is an example of a kernel module. 
 
-| BEGIN MODULE |
-
 ```c
+// module
 void module(int null) {
 
 	printf("elecSH demo module\n");
@@ -20,17 +19,15 @@ void module(int null) {
 };
 ```
 
-| END MODULE |
-
-| BEGIN INSERTION CODE |
-
 ```c
-add_module('m', &module);
+// add the module
+add_module(1337, &module);
 ```
 
-| END INSERTION CODE |
-
-
+```c
+// run the module
+run_module(1337, 0);
+```
 
 # EXPLANATION
 
@@ -38,3 +35,5 @@ The module code itself, is in MODULE. You can paste this into a C file, and comp
 file, into tmp (make sure you mkdir tmp! ), and when you run build.sh, it will link this into the kernel. 
 
 Make sure you edit the kernel with the INSERTION CODE, and also use the latest commit! 
+
+When you run ```run_module(1337, 0);``` after inserting the module, it will execute the module. 
